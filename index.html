@@ -1,0 +1,1307 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hausman Barber delivers precision cuts, modern fades and polished grooming in Port Moresby. Book your premium barber experience now." />
+  <title>Hausman Barber — Port Moresby</title>
+  <link rel="icon" href="img/LOGO.png" />
+  <link rel="apple-touch-icon" href="img/LOGO.png" />
+  <meta property="og:title" content="Hausman Barber — Port Moresby" />
+  <meta property="og:description" content="Precision cuts, sharp fades and clean line-ups in a premium barber experience." />
+  <meta property="og:image" content="img/LOGO.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="img/LOGO.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Hausman Barber",
+    "image": "img/LOGO.png",
+    "description": "Premium barber shop in Port Moresby offering precision cuts, modern fades, clean line-ups, beard grooming and scalp treatments.",
+    "telephone": "+675-7-00-00000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "GB Haus, Kunai Street",
+      "addressLocality": "Port Moresby",
+      "addressRegion": "NCD",
+      "postalCode": "",
+      "addressCountry": "PG"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "-9.4769",
+      "longitude": "147.1907"
+    },
+    "url": "https://hausmanbarber.com",
+    "priceRange": "$$",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "08:00",
+        "closes": "16:00"
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.7",
+      "ratingCount": "10"
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --black: #0d0d0d;
+      --dark: #141414;
+      --surface: #1c1c1c;
+      --surface-soft: rgba(255,255,255,0.05);
+      --border: #2a2a2a;
+      --gold: #c9a84c;
+      --gold-dark: #a07c32;
+      --gold-lt: #e2c876;
+      --cream: #f0ede6;
+      --muted: #8b8b8b;
+      --white: #fafafa;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      min-height: 100vh;
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      background: radial-gradient(circle at top right, rgba(201,168,76,0.08), transparent 28%), linear-gradient(180deg, #0d0d0d 0%, #111 100%);
+      color: var(--cream);
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    nav {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem 2.5rem;
+      backdrop-filter: blur(18px);
+      background: rgba(13,13,13,0.93);
+      border-bottom: 1px solid rgba(201,168,76,0.12);
+    }
+    .brand {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 0.9rem;
+      line-height: 1;
+    }
+    .brand-logo {
+      width: 58px;
+      height: 58px;
+      min-width: 58px;
+      display: grid;
+      place-items: center;
+      border-radius: 16px;
+      overflow: hidden;
+      background: linear-gradient(135deg, rgba(255,255,255,0.16), rgba(201,168,76,0.16));
+      border: 1px solid rgba(255,255,255,0.18);
+      box-shadow: 0 14px 35px rgba(0,0,0,0.18);
+    }
+    .brand-logo img {
+      width: 92%;
+      height: 92%;
+      object-fit: contain;
+      filter: drop-shadow(0 0 12px rgba(201,168,76,0.65));
+    }
+
+    .hero-watermark {
+      position: absolute;
+      right: 6%;
+      top: 8%;
+      width: 220px;
+      height: 220px;
+      background-image: url('img/LOGO.png');
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      opacity: 0.06;
+      filter: grayscale(1) contrast(1.05);
+      pointer-events: none;
+      transform: rotate(-12deg);
+    }
+
+    .footer-brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+    .footer-logo-img {
+      width: 52px;
+      height: 52px;
+      display: inline-grid;
+      place-items: center;
+      border-radius: 12px;
+      overflow: hidden;
+      background: linear-gradient(135deg, rgba(255,255,255,0.14), rgba(201,168,76,0.14));
+      border: 1px solid rgba(255,255,255,0.12);
+      box-shadow: 0 18px 42px rgba(0,0,0,0.16);
+    }
+    .footer-logo-img img { width: 88%; height: 88%; object-fit: contain; display:block; }
+    .brand-main {
+      font-family: 'Playfair Display', serif;
+      font-size: 0.95rem;
+      font-weight: 900;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+    .brand-sub {
+      font-size: 0.6rem;
+      color: var(--muted);
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      margin-top: 0.3rem;
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.75rem;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--cream);
+      opacity: 0.65;
+      transition: opacity 0.2s, color 0.2s;
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      opacity: 1;
+      color: var(--gold);
+    }
+    .nav-cta {
+      padding: 0.7rem 1.55rem;
+      border: 1px solid var(--gold);
+      background: linear-gradient(135deg, rgba(201,168,76,0.95), rgba(231,188,111,0.9));
+      color: var(--gold);
+      font-size: 0.72rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      font-weight: 600;
+      border-radius: 999px;
+      transition: background 0.25s, color 0.25s, transform 0.2s;
+    }
+    .nav-cta:hover { background: var(--gold); color: var(--black); transform: translateY(-1px); }
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      border: none;
+      background: none;
+      cursor: pointer;
+    }
+    .hamburger span {
+      width: 24px;
+      height: 3px;
+      background: var(--gold);
+      border-radius: 99px;
+    }
+    #mob-nav {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1100;
+      background: rgba(13,13,13,0.98);
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      padding: 3rem;
+      opacity: 0;
+      animation: fadeIn 0.3s ease forwards;
+    }
+    #mob-nav.open { display: flex; }
+    #mob-nav a {
+      color: var(--cream);
+      font-size: 1.1rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      opacity: 0;
+      animation: slideUp 0.5s ease forwards;
+    }
+    #mob-nav a:nth-child(1) { animation-delay: 0.1s; }
+    #mob-nav a:nth-child(2) { animation-delay: 0.15s; }
+    #mob-nav a:nth-child(3) { animation-delay: 0.2s; }
+    #mob-nav a:nth-child(4) { animation-delay: 0.25s; }
+    #mob-nav a:nth-child(5) { animation-delay: 0.3s; }
+    #mob-nav a:nth-child(6) { animation-delay: 0.35s; }
+    #mob-nav .close-btn {
+      position: absolute;
+      top: 1.5rem;
+      right: 1.5rem;
+      background: none;
+      border: none;
+      color: var(--muted);
+      font-size: 1.8rem;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+    #mob-nav .close-btn:hover { color: var(--cream); }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes slideUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    .booking-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1200;
+      background: rgba(9, 9, 9, 0.94);
+      padding: 1.5rem;
+      overflow-y: auto;
+      justify-content: center;
+      align-items: center;
+    }
+    .booking-overlay.open { display: flex; }
+    .booking-panel {
+      width: min(980px, 100%);
+      background: #101010;
+      border: 1px solid rgba(201,168,76,0.16);
+      border-radius: 28px;
+      box-shadow: 0 40px 120px rgba(0,0,0,0.44);
+      padding: 2rem;
+      position: relative;
+    }
+    .booking-close {
+      position: absolute;
+      top: 1.2rem;
+      right: 1.2rem;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(255,255,255,0.04);
+      color: var(--cream);
+      font-size: 1.15rem;
+      cursor: pointer;
+    }
+    .booking-header { margin-bottom: 1.5rem; }
+    .booking-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.3rem, 4vw, 3rem);
+      margin-bottom: 0.5rem;
+      color: var(--white);
+    }
+    .booking-copy {
+      color: rgba(240,237,230,0.72);
+      line-height: 1.8;
+      margin-bottom: 2rem;
+    }
+    .booking-steps {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0,1fr));
+      gap: 0.9rem;
+      margin-bottom: 1.8rem;
+    }
+    .booking-step-label {
+      padding: 0.85rem 1rem;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.05);
+      color: rgba(240,237,230,0.65);
+      font-size: 0.78rem;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+    }
+    .booking-step-label.active {
+      background: rgba(201,168,76,0.18);
+      color: var(--gold);
+      border: 1px solid rgba(201,168,76,0.2);
+    }
+    .booking-section { display: none; gap: 1.5rem; }
+    .booking-section.active { display: grid; }
+    .booking-services {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0,1fr));
+      gap: 1rem;
+    }
+    .booking-service {
+      padding: 1.3rem;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 22px;
+      background: rgba(255,255,255,0.03);
+      cursor: pointer;
+      transition: transform 0.22s, border-color 0.22s, background 0.22s;
+      text-align: left;
+    }
+    .booking-service:hover,
+    .booking-service.selected {
+      transform: translateY(-2px);
+      border-color: rgba(201,168,76,0.3);
+      background: rgba(255,255,255,0.06);
+    }
+    .booking-service h3 {
+      margin-bottom: 0.6rem;
+      color: var(--white);
+      font-size: 1.05rem;
+    }
+    .booking-service p,
+    .booking-service .price {
+      color: rgba(240,237,230,0.75);
+      line-height: 1.7;
+    }
+    .booking-service .price {
+      margin-top: 0.85rem;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      color: var(--gold);
+    }
+    .booking-form { display: grid; gap: 1rem; }
+    .booking-form .field label { color: rgba(240,237,230,0.72); }
+    .payment-panel {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,168,76,0.12);
+      border-radius: 22px;
+      padding: 1.5rem;
+      display: grid;
+      gap: 1rem;
+    }
+    .booking-actions { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: flex-end; margin-top: 1rem; }
+    .receipt-preview {
+      padding: 1rem;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,168,76,0.12);
+      color: var(--cream);
+    }
+    .booking-success {
+      background: rgba(39,174,96,0.12);
+      border: 1px solid rgba(39,174,96,0.22);
+      border-radius: 22px;
+      padding: 1.5rem;
+      color: var(--cream);
+    }
+    .booking-success strong { display: block; margin-bottom: 0.75rem; }
+    @media (max-width: 820px) {
+      .booking-steps { grid-template-columns: 1fr; }
+      .booking-services { grid-template-columns: 1fr; }
+    }
+    main { padding-top: 92px; }
+    .section {
+      width: min(1200px, calc(100% - 3rem));
+      margin: 0 auto;
+      padding: 5rem 0;
+    }
+    .hero {
+      min-height: calc(100vh - 92px);
+      display: grid;
+      place-items: center;
+      text-align: left;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, rgba(13,13,13,0.72), rgba(13,13,13,0.72)), url("img/INTERIOR.jpg") center/cover no-repeat;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top left, rgba(201,168,76,0.18), transparent 22%), radial-gradient(circle at bottom right, rgba(0,0,0,0.24), transparent 38%);
+      pointer-events: none;
+    }
+    .hero-copy {
+      position: relative;
+      z-index: 1;
+      max-width: 780px;
+      padding: 0.4rem 0.2rem;
+      text-shadow: 0 26px 60px rgba(0,0,0,0.32);
+    }
+    .hero-brand {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.2rem;
+      justify-content: center;
+    }
+    .hero-brand img {
+      width: 110px;
+      height: 110px;
+      object-fit: contain;
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.18), rgba(201,168,76,0.18));
+      padding: 10px;
+      border: 1px solid rgba(255,255,255,0.18);
+      box-shadow: 0 28px 60px rgba(0,0,0,0.35);
+      display: block;
+    }
+    @media (max-width: 820px) {
+      .hero-brand { justify-content: center; }
+      .hero-brand img { width: 76px; height: 76px; }
+    }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.35em;
+      font-size: 0.72rem;
+      color: var(--gold);
+      margin-bottom: 1.6rem;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      flex: 1;
+      max-width: 48px;
+      height: 1px;
+      background: currentColor;
+      opacity: 0.55;
+    }
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3.4rem, 6vw, 5.8rem);
+      line-height: 0.95;
+      color: var(--white);
+      margin-bottom: 1.25rem;
+    }
+    .hero-title em { color: var(--gold); font-style: normal; }
+    .hero-text {
+      max-width: 540px;
+      color: rgba(240,237,230,0.72);
+      line-height: 1.85;
+      margin-bottom: 2.5rem;
+      font-size: 1rem;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem 2.2rem;
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--black);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 600;
+      box-shadow: 0 18px 50px rgba(201,168,76,0.16);
+      cursor: pointer;
+      transition: transform 0.2s, background 0.25s;
+    }
+    .btn-primary:hover { background: var(--gold-lt); transform: translateY(-1px); }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.95rem 2rem;
+      border: 1px solid rgba(240,237,230,0.22);
+      background: rgba(255,255,255,0.05);
+      color: var(--cream);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 0.25s, color 0.25s;
+    }
+    .btn-secondary:hover { border-color: var(--cream); color: var(--white); }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 3.8vw, 3.4rem);
+      line-height: 1.05;
+      margin-bottom: 1rem;
+      color: var(--white);
+    }
+    .section-title em { color: var(--gold); font-style: normal; }
+    .section-sub {
+      max-width: 760px;
+      color: rgba(240,237,230,0.72);
+      line-height: 1.8;
+      margin-bottom: 2.5rem;
+    }
+    .about-grid {
+      display: grid;
+      gap: 3rem;
+      grid-template-columns: 1.3fr 0.9fr;
+      align-items: center;
+    }
+    .about-copy p {
+      margin-bottom: 1.3rem;
+      color: rgba(240,237,230,0.72);
+      line-height: 1.75;
+    }
+    .about-copy .hero-eyebrow { margin-bottom: 1rem; }
+    .about-image {
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 32px 80px rgba(0,0,0,0.3);
+      border: 1px solid rgba(201,168,76,0.12);
+      min-height: 360px;
+      max-height: 520px;
+      aspect-ratio: 4 / 5;
+      background: rgba(255,255,255,0.03);
+    }
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      object-position: center center;
+    }
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 1rem;
+    }
+    .service-card {
+      padding: 2rem;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,168,76,0.12);
+      border-radius: 28px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.16);
+      transition: transform 0.25s, background 0.25s;
+    }
+    .service-card:hover { transform: translateY(-4px); background: rgba(255,255,255,0.05); }
+    .service-icon { font-size: 1.8rem; margin-bottom: 1.1rem; }
+    .service-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      margin-bottom: 0.9rem;
+      color: var(--white);
+    }
+    .service-desc {
+      color: rgba(240,237,230,0.7);
+      line-height: 1.75;
+      margin-bottom: 1.2rem;
+      font-size: 0.95rem;
+    }
+    .service-price {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      color: var(--gold);
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 260px;
+      gap: 14px;
+    }
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(201,168,76,0.12);
+      background: var(--surface);
+      display: grid;
+      place-items: center;
+      color: var(--cream);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+    .gallery-item::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0,0,0,0.12), rgba(0,0,0,0.55));
+      transition: opacity 0.25s ease;
+    }
+    .gallery-item:hover::before { opacity: 0.35; }
+    .gallery-label {
+      position: absolute;
+      bottom: 1rem;
+      left: 1rem;
+      z-index: 1;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .gallery-item.gallery-tall { grid-column: span 2; grid-row: span 2; }
+    .gallery-item.gallery-wide { grid-column: span 2; }
+
+    @media (min-width: 1200px) {
+      .gallery-grid { grid-auto-rows: 300px; gap: 18px; }
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 1.2rem;
+      margin-bottom: 2rem;
+    }
+    .review-card {
+      padding: 1.8rem;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,168,76,0.12);
+      border-radius: 28px;
+      box-shadow: 0 18px 55px rgba(0,0,0,0.12);
+      position: relative;
+    }
+    .review-card::before {
+      content: '"';
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      font-family: 'Playfair Display', serif;
+      font-size: 4.5rem;
+      color: rgba(201,168,76,0.18);
+    }
+    .review-stars { color: var(--gold); font-size: 0.9rem; margin-bottom: 0.9rem; }
+    .review-text {
+      color: rgba(240,237,230,0.75);
+      line-height: 1.8;
+      margin-bottom: 1.1rem;
+      font-size: 0.92rem;
+    }
+    .review-author {
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.7rem;
+    }
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2.5rem;
+      align-items: stretch;
+    }
+    .contact-form {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,168,76,0.12);
+      border-radius: 28px;
+      padding: 2rem;
+    }
+    .field {
+      display: grid;
+      gap: 0.35rem;
+      margin-bottom: 1.2rem;
+    }
+    .field label {
+      font-size: 0.68rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .field input,
+    .field textarea,
+    .field select {
+      width: 100%;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,168,76,0.14);
+      color: var(--cream);
+      padding: 0.95rem 1rem;
+      font-size: 0.95rem;
+      font-family: 'Inter', sans-serif;
+      outline: none;
+    }
+    .field input:focus,
+    .field textarea:focus,
+    .field select:focus { border-color: var(--gold); }
+    .field textarea { min-height: 140px; resize: vertical; }
+    .info-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,168,76,0.12);
+      border-radius: 28px;
+      padding: 2rem;
+      display: grid;
+      gap: 1.5rem;
+    }
+    .info-block { display: grid; gap: 0.4rem; }
+    .info-label {
+      font-size: 0.68rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .info-value {
+      color: var(--cream);
+      line-height: 1.8;
+      font-size: 0.96rem;
+    }
+    .info-value a { color: var(--gold); }
+    .open-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.66rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      border: 1px solid rgba(39,174,96,0.35);
+      background: rgba(39,174,96,0.12);
+      color: #2ecc71;
+      width: fit-content;
+    }
+    .map-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(201,168,76,0.12);
+      width: 100%;
+      height: 480px;
+      display: block;
+      padding: 0;
+      position: relative;
+      overflow: hidden;
+      border-radius: 28px;
+    }
+    .map-card iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+    .map-card::before { display: none; }
+    .map-card strong { display: none; }
+    .map-card p { display: none; }
+    .map-card .map-link { display: none; }
+    .section-footer {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-top: 3rem;
+      padding-top: 3rem;
+      border-top: 1px solid rgba(201,168,76,0.1);
+      color: rgba(240,237,230,0.68);
+      font-size: 0.9rem;
+    }
+    .footer-brand {
+      font-family: 'Playfair Display', serif;
+      font-weight: 900;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.3rem;
+    }
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      align-items: center;
+    }
+    .footer-copy { color: rgba(136,136,136,0.55); font-size: 0.78rem; letter-spacing: 0.1em; }
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    @media (max-width: 1040px) {
+      .about-grid, .contact-grid, .location-grid { grid-template-columns: 1fr; }
+      .gallery-item.gallery-tall, .gallery-item.gallery-wide { grid-column: auto; grid-row: auto; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 220px; }
+    }
+    @media (max-width: 820px) {
+      nav { padding: 1rem 1.25rem; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .section { width: calc(100% - 2rem); }
+      .gallery-grid { grid-template-columns: 1fr; grid-auto-rows: 180px; }
+      .hero { text-align: center; }
+      .hero-copy { padding: 0 0.5rem; }
+    }
+    @media (max-width: 640px) {
+      .hero-title { font-size: clamp(2.6rem, 10vw, 4.2rem); }
+      .service-grid, .reviews-grid { grid-template-columns: 1fr; }
+      .hero-actions { justify-content: center; }
+      .section-footer { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a href="#home" class="brand">
+    <span class="brand-logo"><img src="img/LOGO.png" alt="Hausman Barber logo" loading="lazy" decoding="async"></span>
+    <span>
+      <span class="brand-main">Hausman</span>
+      <span class="brand-sub">Barber · Port Moresby</span>
+    </span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home" class="nav-link">Home</a></li>
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#services" class="nav-link">Services</a></li>
+    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+    <li><a href="#contact" class="nav-link">Contact</a></li>
+  </ul>
+  <a class="nav-cta" href="#" onclick="openBooking(); return false;">Book Now</a>
+  <button class="hamburger" aria-label="Open menu" onclick="openMobileNav()"><span></span><span></span><span></span></button>
+</nav>
+<div id="mob-nav">
+  <button class="close-btn" aria-label="Close menu" onclick="closeMobileNav()">✕</button>
+  <a href="#home" onclick="closeMobileNav()">Home</a>
+  <a href="#about" onclick="closeMobileNav()">About</a>
+  <a href="#services" onclick="closeMobileNav()">Services</a>
+  <a href="#gallery" onclick="closeMobileNav()">Gallery</a>
+  <a href="#reviews" onclick="closeMobileNav()">Reviews</a>
+  <a href="#contact" onclick="closeMobileNav()">Contact</a>
+</div>
+<main>
+  <section id="home" class="section hero">
+    <div class="hero-watermark" aria-hidden="true"></div>
+    <div class="hero-copy reveal">
+      <div class="hero-brand"><img src="img/LOGO.png" alt="Hausman Barber logo" loading="eager" decoding="async"></div>
+      <div class="hero-eyebrow">Port Moresby's sharpest barber shop</div>
+      <h1 class="hero-title">Hausman <em>Barber</em></h1>
+      <p class="hero-text">Precision cuts, sharp fades and clean line-ups in a premium barber experience. From classic styles to modern finishes, we make every visit look and feel exceptional.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#" onclick="openBooking(); return false;">Book an Appointment</a>
+        <a class="btn-secondary" href="#services">View Services</a>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="section reveal">
+    <div class="about-grid">
+      <div class="about-copy">
+        <div class="hero-eyebrow">Our story</div>
+        <h2 class="section-title">Craft, precision and a confident finish.</h2>
+        <p>Hausman Barber opened to serve Port Moresby men who expect more than a quick cut. We combine skilled technique, premium care and an elevated atmosphere so every client leaves feeling sharp.</p>
+        <p>Whether you're preparing for work, an event or just want to look your best, we tailor each service to your style and hair type. Clean edges, strong fades and a polished result are our standard.</p>
+        <p>Located at GB Haus on Kunai Street, our team brings modern barbering with respect for classic craft.</p>
+      </div>
+      <div class="about-image reveal"><img src="img/TEAM.jpg" alt="Hausman Barber team" loading="lazy" decoding="async" /></div>
+    </div>
+  </section>
+  <section id="services" class="section reveal">
+    <div>
+      <div class="hero-eyebrow">What we do</div>
+      <h2 class="section-title">Services designed for every look.</h2>
+      <p class="section-sub">Every service is executed with care and precision. Prices are starting rates in Papua New Guinea Kina (K).</p>
+    </div>
+    <div class="service-grid">
+      <article class="service-card reveal">
+        <div class="service-icon">✂️</div>
+        <div class="service-name">Signature Cut</div>
+        <p class="service-desc">A tailored haircut with consultation, wash, cut and styling for a polished finish.</p>
+        <div class="service-price">From K35</div>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-icon">💈</div>
+        <div class="service-name">Fade & Line-Up</div>
+        <p class="service-desc">Skin fade with razor-sharp edges, perfect for a clean, defined appearance.</p>
+        <div class="service-price">From K40</div>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-icon">🪒</div>
+        <div class="service-name">Beard Trim & Shape</div>
+        <p class="service-desc">Beard shaping, trim and tidy with hot towel finish for a neat, groomed result.</p>
+        <div class="service-price">From K25</div>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-icon">👑</div>
+        <div class="service-name">Full Groom Package</div>
+        <p class="service-desc">Complete package with haircut, fade, beard grooming and styling for a full refresh.</p>
+        <div class="service-price">From K65</div>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-icon">👦</div>
+        <div class="service-name">Kids' Cut</div>
+        <p class="service-desc">Patient, friendly cuts for children, from first trim to regular styling.</p>
+        <div class="service-price">From K20</div>
+      </article>
+      <article class="service-card reveal">
+        <div class="service-icon">🌿</div>
+        <div class="service-name">Scalp Treatment</div>
+        <p class="service-desc">A nourishing scalp massage and treatment to refresh hair and skin.</p>
+        <div class="service-price">From K30</div>
+      </article>
+    </div>
+  </section>
+  <section id="gallery" class="section reveal">
+    <div>
+      <div class="hero-eyebrow">Our work</div>
+      <h2 class="section-title">Gallery of clean styles.</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal gallery-tall"><img src="img/FADE AND LINE.jpg" alt="Fade and line haircut" loading="lazy" decoding="async" /><div class="gallery-label">Fade & Line</div></div>
+      <div class="gallery-item reveal"><img src="img/SIGNATURE.jpg" alt="Signature haircut" loading="lazy" decoding="async" /><div class="gallery-label">Signature Cut</div></div>
+      <div class="gallery-item reveal"><img src="img/BEARD TRIM.jpg" alt="Beard trim and shape" loading="lazy" decoding="async" /><div class="gallery-label">Beard Trim</div></div>
+      <div class="gallery-item reveal"><img src="img/FULL GROOM.jpg" alt="Full groom service" loading="lazy" decoding="async" /><div class="gallery-label">Full Groom</div></div>
+      <div class="gallery-item reveal gallery-wide"><img src="img/KIDS.jpg" alt="Kids haircut" loading="lazy" decoding="async" /><div class="gallery-label">Kids Cut</div></div>
+      <div class="gallery-item reveal"><img src="img/SCALP TREATMENT.jpg" alt="Scalp treatment" loading="lazy" decoding="async" /><div class="gallery-label">Scalp Care</div></div>
+    </div>
+    <p class="section-sub">This gallery highlights our clean lines, crisp fades, and professional finish. Replace placeholders with your best photos when ready.</p>
+  </section>
+  <section id="reviews" class="section reveal">
+    <div>
+      <div class="hero-eyebrow">Client feedback</div>
+      <h2 class="section-title">Trusted by Port Moresby.</h2>
+    </div>
+    <div class="reviews-grid">
+      <article class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Best barber in POM, hands down. The fade was clean, the atmosphere was relaxed, and the barber knew exactly what I wanted.</p>
+        <div class="review-author">— Google Reviewer</div>
+      </article>
+      <article class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Walked in unsure and walked out looking sharp. Razor edge work and a polished finish every time.</p>
+        <div class="review-author">— Google Reviewer</div>
+      </article>
+      <article class="review-card reveal">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">Great barbers, clean shop and consistent quality. Worth the visit for a fresh look every time.</p>
+        <div class="review-author">— Google Reviewer</div>
+      </article>
+    </div>
+    <div class="info-card reveal">
+      <div class="info-label">Google rating</div>
+      <div class="info-value">4.7 stars · 10+ local reviews</div>
+    </div>
+  </section>
+  <section id="contact" class="section reveal">
+    <div class="contact-grid">
+      <div class="contact-form reveal">
+        <div class="hero-eyebrow">Book or enquire</div>
+        <h2 class="section-title">Contact <em>Hausman</em></h2>
+        <div class="field">
+          <label for="name">Your Name *</label>
+          <input id="name" type="text" placeholder="John Kila" />
+        </div>
+        <div class="field">
+          <label for="contact">Phone or Email *</label>
+          <input id="contact" type="text" placeholder="7xxx xxxx or you@example.com" />
+        </div>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <select id="subject">
+            <option value="">Select a subject</option>
+            <option>General Enquiry</option>
+            <option>Booking Request</option>
+            <option>Price Info</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message *</label>
+          <textarea id="message" placeholder="How can we help you?"></textarea>
+        </div>
+        <button class="btn-primary" type="button" onclick="submitContact()">Send Message</button>
+        <div id="success-box" style="display:none; margin-top:1.5rem; padding:1.4rem; background: rgba(201,168,76,0.12); border:1px solid rgba(201,168,76,0.2); color: var(--cream);">
+          <strong>Message received!</strong>
+          <p style="margin-top:0.7rem; color: rgba(240,237,230,0.75);">We'll reach out to you via phone or WhatsApp soon.</p>
+        </div>
+      </div>
+      <div class="info-card reveal">
+        <div class="info-block">
+          <div class="info-label">Address</div>
+          <div class="info-value">GB Haus, Kunai Street<br>Port Moresby, NCD</div>
+        </div>
+        <div class="info-block">
+          <div class="info-label">Hours</div>
+          <div class="info-value">Mon–Fri: 8:00 AM – 6:00 PM<br>Saturday: 8:00 AM – 4:00 PM<br>Sunday: Closed<br><span id="open-status" class="open-pill">Open Now</span></div>
+        </div>
+        <div class="info-block">
+          <div class="info-label">WhatsApp</div>
+          <div class="info-value"><a href="https://wa.me/67570000000" target="_blank" rel="noopener noreferrer">+675 700 00000</a></div>
+        </div>
+        <div class="info-block">
+          <div class="info-label">Payments</div>
+          <div class="info-value">Cash · BSP Mobile · Kina Bank · ANZ</div>
+        </div>
+        <div style="display:flex; gap: 0.85rem; flex-wrap: wrap; margin-top: 0.5rem;">
+          <a class="btn-primary" href="https://wa.me/67570000000" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
+          <a class="btn-secondary" href="https://maps.google.com/?q=Hausman+Barber+Port+Moresby" target="_blank" rel="noopener noreferrer">Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section reveal">
+    <div class="map-card">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.6378942595367!2d147.19070742345082!3d-9.476898590524108!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6bd639a3f1b1b1b1%3A0x1b1b1b1b1b1b1b1b!2sKunai%20St%2C%20Port%20Moresby!5e0!3m2!1sen!2spg!4v1718000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+</main>
+  <div id="booking-modal" class="booking-overlay" aria-hidden="true">
+    <div class="booking-panel">
+      <button class="booking-close" aria-label="Close booking form" onclick="closeBooking()">✕</button>
+      <div class="booking-header">
+        <h2 class="booking-title">Book your appointment</h2>
+        <p class="booking-copy">Select a service, enter your details, choose your payment method, then upload your receipt for confirmation.</p>
+      </div>
+      <div class="booking-steps">
+        <span class="booking-step-label active" data-step="1">Service</span>
+        <span class="booking-step-label" data-step="2">Details</span>
+        <span class="booking-step-label" data-step="3">Payment</span>
+        <span class="booking-step-label" data-step="4">Confirm</span>
+      </div>
+      <div class="booking-section active" data-step="1">
+        <div class="booking-services">
+          <button type="button" class="booking-service" onclick="selectBookingService('Signature Cut', 'K35')">
+            <h3>Signature Cut</h3>
+            <p>Tailored haircut with consultation, wash and styling.</p>
+            <div class="price">From K35</div>
+          </button>
+          <button type="button" class="booking-service" onclick="selectBookingService('Fade & Line-Up', 'K40')">
+            <h3>Fade & Line-Up</h3>
+            <p>Skin fade with razor-sharp edges for a crisp look.</p>
+            <div class="price">From K40</div>
+          </button>
+          <button type="button" class="booking-service" onclick="selectBookingService('Beard Trim & Shape', 'K25')">
+            <h3>Beard Trim & Shape</h3>
+            <p>Neat beard shaping and tidy grooming.</p>
+            <div class="price">From K25</div>
+          </button>
+          <button type="button" class="booking-service" onclick="selectBookingService('Full Groom Package', 'K65')">
+            <h3>Full Groom Package</h3>
+            <p>Complete haircut, beard grooming and styling.</p>
+            <div class="price">From K65</div>
+          </button>
+          <button type="button" class="booking-service" onclick="selectBookingService('Kids\' Cut', 'K20')">
+            <h3>Kids' Cut</h3>
+            <p>Friendly children's haircut service.</p>
+            <div class="price">From K20</div>
+          </button>
+          <button type="button" class="booking-service" onclick="selectBookingService('Scalp Treatment', 'K30')">
+            <h3>Scalp Treatment</h3>
+            <p>Refreshing head massage and scalp care.</p>
+            <div class="price">From K30</div>
+          </button>
+        </div>
+        <div class="booking-actions">
+          <button class="btn-primary" type="button" onclick="validateBookingService()">Continue</button>
+        </div>
+      </div>
+      <div class="booking-section" data-step="2">
+        <form class="booking-form" onsubmit="event.preventDefault(); goBookingStep(3);">
+          <div class="field"><label for="book-name">Name *</label><input id="book-name" type="text" placeholder="John Kila" required></div>
+          <div class="field"><label for="book-contact">Phone or Email *</label><input id="book-contact" type="text" placeholder="7xxx xxxx or you@example.com" required></div>
+          <div class="field"><label for="book-date">Preferred Date</label><input id="book-date" type="date"></div>
+          <div class="field"><label for="book-time">Preferred Time</label><input id="book-time" type="time"></div>
+          <div class="field"><label for="book-notes">Notes</label><textarea id="book-notes" placeholder="Any style reference or request"></textarea></div>
+          <div class="booking-actions">
+            <button class="btn-secondary" type="button" onclick="goBookingStep(1)">Back</button>
+            <button class="btn-primary" type="submit">Next</button>
+          </div>
+        </form>
+      </div>
+      <div class="booking-section" data-step="3">
+        <div class="payment-panel">
+          <p><strong>Step 3:</strong> Make a mobile banking payment for your chosen service, then upload the receipt.</p>
+          <div class="info-block">
+            <div class="info-label">Selected service</div>
+            <div class="info-value" id="payment-service">None</div>
+          </div>
+          <div class="info-block">
+            <div class="info-label">Estimated price</div>
+            <div class="info-value" id="payment-price">—</div>
+          </div>
+          <div class="info-block">
+            <div class="info-label">BSP Mobile</div>
+            <div class="info-value">Account: 675-123-4567</div>
+          </div>
+          <div class="info-block">
+            <div class="info-label">Kina Bank</div>
+            <div class="info-value">Account: 1234 5678 9012</div>
+          </div>
+          <div class="info-block">
+            <div class="info-label">Payment description</div>
+            <div class="info-value">HAUSMAN BOOKING</div>
+          </div>
+          <div class="receipt-upload">
+            <label for="receipt-file">Upload payment receipt</label>
+            <input id="receipt-file" type="file" accept="image/*,.pdf" onchange="previewReceipt(event)">
+            <div id="receipt-preview" class="receipt-preview">No receipt uploaded yet.</div>
+          </div>
+        </div>
+        <div class="booking-actions">
+          <button class="btn-secondary" type="button" onclick="goBookingStep(2)">Back</button>
+          <button class="btn-primary" type="button" onclick="goBookingStep(4)">Submit Booking</button>
+        </div>
+      </div>
+      <div class="booking-section" data-step="4">
+        <div class="booking-success">
+          <strong>Booking request received!</strong>
+          <p>Your appointment request has been sent. The shop will confirm once the payment receipt has been received.</p>
+          <p><strong>Selected service:</strong> <span id="summary-service">—</span></p>
+          <p><strong>Service price:</strong> <span id="summary-price">—</span></p>
+          <p><strong>Contact:</strong> <span id="summary-contact">—</span></p>
+          <p><strong>Receipt:</strong> <span id="summary-receipt">Not uploaded</span></p>
+        </div>
+        <div class="booking-actions">
+          <button class="btn-secondary" type="button" onclick="goBookingStep(1)">Book Another</button>
+          <button class="btn-primary" type="button" onclick="closeBooking()">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+<footer class="section">
+  <div class="section-footer reveal">
+    <div class="footer-brand-wrap">
+      <span class="footer-logo-img" aria-hidden="true"><img src="img/LOGO.png" alt=""></span>
+      <div>
+        <div class="footer-brand">Hausman Barber</div>
+        <div>GB Haus · Kunai Street · Port Moresby</div>
+      </div>
+    </div>
+    <div class="footer-row">
+      <span>© 2026 Hausman Barber</span>
+      <span>WhatsApp · Instagram · Google Maps</span>
+    </div>
+  </div>
+</footer>
+<script>
+  const navLinks = document.querySelectorAll('.nav-link');
+  const sections = document.querySelectorAll('section');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + id));
+      }
+    });
+  }, { threshold: 0.35 });
+  sections.forEach(section => observer.observe(section));
+
+  const reveals = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => revealObserver.observe(el));
+
+  function openMobileNav() { document.getElementById('mob-nav').classList.add('open'); }
+  function closeMobileNav() { document.getElementById('mob-nav').classList.remove('open'); }
+  window.openMobileNav = openMobileNav;
+  window.closeMobileNav = closeMobileNav;
+
+  let bookingState = {
+    service: '',
+    price: '',
+    name: '',
+    contact: '',
+    date: '',
+    time: '',
+    notes: '',
+    receiptName: 'Not uploaded'
+  };
+
+  function openBooking() {
+    document.getElementById('booking-modal').classList.add('open');
+    document.getElementById('booking-modal').setAttribute('aria-hidden', 'false');
+    goBookingStep(1);
+  }
+
+  function closeBooking() {
+    document.getElementById('booking-modal').classList.remove('open');
+    document.getElementById('booking-modal').setAttribute('aria-hidden', 'true');
+  }
+
+  function goBookingStep(step) {
+    const sections = document.querySelectorAll('.booking-section');
+    const labels = document.querySelectorAll('.booking-step-label');
+    sections.forEach(section => section.classList.toggle('active', section.dataset.step === String(step)));
+    labels.forEach(label => label.classList.toggle('active', label.dataset.step === String(step)));
+    if (step === 4) {
+      document.getElementById('summary-service').textContent = bookingState.service || 'Not selected';
+      document.getElementById('summary-price').textContent = bookingState.price || '—';
+      document.getElementById('summary-contact').textContent = bookingState.contact || 'Not provided';
+      document.getElementById('summary-receipt').textContent = bookingState.receiptName;
+    }
+    if (step === 3) {
+      document.getElementById('payment-service').textContent = bookingState.service || 'Not selected';
+      document.getElementById('payment-price').textContent = bookingState.price || '—';
+    }
+  }
+
+  function selectBookingService(service, price) {
+    bookingState.service = service;
+    bookingState.price = price;
+    document.querySelectorAll('.booking-service').forEach(btn => {
+      btn.classList.toggle('selected', btn.textContent.includes(service));
+    });
+  }
+
+  function validateBookingService() {
+    if (!bookingState.service) {
+      alert('Please select a service before continuing.');
+      return;
+    }
+    goBookingStep(2);
+  }
+
+  function previewReceipt(event) {
+    const file = event.target.files[0];
+    const preview = document.getElementById('receipt-preview');
+    if (!file) {
+      bookingState.receiptName = 'Not uploaded';
+      preview.textContent = 'No receipt uploaded yet.';
+      return;
+    }
+    bookingState.receiptName = file.name;
+    preview.textContent = `Receipt uploaded: ${file.name}`;
+  }
+
+  document.querySelector('.booking-form').addEventListener('submit', event => {
+    event.preventDefault();
+    const name = document.getElementById('book-name').value.trim();
+    const contact = document.getElementById('book-contact').value.trim();
+    const date = document.getElementById('book-date').value;
+    const time = document.getElementById('book-time').value;
+    const notes = document.getElementById('book-notes').value.trim();
+    if (!bookingState.service) {
+      alert('Please select a service before continuing.');
+      goBookingStep(1);
+      return;
+    }
+    if (!name || !contact) {
+      alert('Please enter your name and contact details.');
+      return;
+    }
+    bookingState.name = name;
+    bookingState.contact = contact;
+    bookingState.date = date;
+    bookingState.time = time;
+    bookingState.notes = notes;
+    goBookingStep(3);
+  });
+
+  function submitContact() {
+    const name = document.getElementById('name').value.trim();
+    const contact = document.getElementById('contact').value.trim();
+    const message = document.getElementById('message').value.trim();
+    if (!name || !contact || !message) {
+      alert('Please fill in your name, contact and message.');
+      return;
+    }
+    document.getElementById('success-box').style.display = 'block';
+  }
+
+  (function updateOpenStatus() {
+    const now = new Date();
+    const day = now.getDay();
+    const hour = now.getHours();
+    const open = day >= 1 && day <= 6 && hour >= 8 && hour < 18;
+    const badge = document.getElementById('open-status');
+    badge.textContent = open ? 'Open Now' : 'Closed';
+    badge.style.background = open ? 'rgba(39,174,96,0.12)' : 'rgba(231,76,60,0.12)';
+    badge.style.color = open ? '#2ecc71' : '#e74c3c';
+    badge.style.borderColor = open ? 'rgba(46,204,113,0.24)' : 'rgba(231,76,60,0.24)';
+  })();
+</script>
+</body>
+</html>
